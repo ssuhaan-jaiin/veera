@@ -1,0 +1,36 @@
+# Environment variables — never commit this
+.env
+.env.local
+.env.production
+
+# Python
+.venv
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+
+# Data files — too large for git, download separately
+data/uk/*.csv
+data/india/*.csv
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ADK
+.adk/

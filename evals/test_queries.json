@@ -1,0 +1,62 @@
+[
+  {
+    "id": "eval_001",
+    "query": "What are the most dangerous roads for cyclists in London?",
+    "expected_agents": ["data_agent", "spatial_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "WHERE IT CLUSTERS", "WHAT SHOULD CHANGE", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_002",
+    "query": "Why does the A316 have high accident rates in winter?",
+    "expected_agents": ["data_agent", "causal_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "WHY IT LIKELY HAPPENED", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_003",
+    "query": "Compare pedestrian fatality rates in the UK versus India",
+    "expected_agents": ["data_agent", "comparison_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "INDIA / UK CONTEXT", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_004",
+    "query": "Which age group has the most road casualties in the UK?",
+    "expected_agents": ["data_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_005",
+    "query": "What interventions would most reduce fatal accidents in rural areas?",
+    "expected_agents": ["data_agent", "spatial_agent", "policy_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "WHERE IT CLUSTERS", "WHAT SHOULD CHANGE", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_006",
+    "query": "Show me accident hotspots in Greater Manchester",
+    "expected_agents": ["data_agent", "spatial_agent", "explainability_agent"],
+    "expected_output_sections": ["WHERE IT CLUSTERS", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_007",
+    "query": "How many times more likely are you to die on an Indian road than a UK road?",
+    "expected_agents": ["comparison_agent", "explainability_agent"],
+    "expected_output_sections": ["INDIA / UK CONTEXT", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_008",
+    "query": "What weather conditions are most associated with serious accidents on motorways?",
+    "expected_agents": ["data_agent", "causal_agent", "explainability_agent"],
+    "expected_output_sections": ["WHY IT LIKELY HAPPENED", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_009",
+    "query": "Which UK local authority has seen the most improvement in road safety over the last 5 years?",
+    "expected_agents": ["data_agent", "spatial_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "WHERE IT CLUSTERS", "DATA SOURCES", "TRUST NOTE"]
+  },
+  {
+    "id": "eval_010",
+    "query": "Is the A5 road dangerous and if so what should be done about it?",
+    "expected_agents": ["data_agent", "causal_agent", "policy_agent", "explainability_agent"],
+    "expected_output_sections": ["WHAT HAPPENED", "WHY IT LIKELY HAPPENED", "WHAT SHOULD CHANGE", "DATA SOURCES", "TRUST NOTE"]
+  }
+]
