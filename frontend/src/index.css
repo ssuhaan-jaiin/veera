@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0a1628;
+  color: #f0f4f8;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.leaflet-popup-content-wrapper {
+  background: #0f1f38;
+  border: 1px solid #1e3a52;
+  border-radius: 8px;
+  color: #D9DCD6;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+}
+.leaflet-popup-tip {
+  background: #0f1f38;
+}
+
+.markdown-content strong {
+  font-weight: 700;
+  color: #fff;
+}
+
+.markdown-content ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-content p {
+  margin-bottom: 0.75rem;
+}
+
+.markdown-content p:last-child {
+  margin-bottom: 0;
+}
