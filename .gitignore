@@ -15,7 +15,9 @@ build/
 
 # Data files — too large for git, download separately
 data/uk/*.csv
-data/india/*.csv
+
+# India source PDFs — reference only, app reads the extracted summary CSVs instead
+data/india/*.pdf
 
 # Node / Frontend
 frontend/node_modules/

@@ -15,4 +15,4 @@ ENV PORT=8000
 EXPOSE 8000
 
 # Run the ADK web server
-CMD ["adk", "web", "--host", "0.0.0.0", "--port", "8000", "agents/orchestrator/"]
+CMD ["adk", "web", "--host", "0.0.0.0", "--port", "8000", "--allow_origins", "*", "agents/orchestrator/"]

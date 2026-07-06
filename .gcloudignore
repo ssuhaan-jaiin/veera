@@ -1,0 +1,11 @@
+.git
+.gitignore
+.venv
+.vscode
+.DS_Store
+__pycache__/
+*.pyc
+frontend/
+evals/
+data/india/*.pdf
+DEPLOYMENT_GUIDE.md
