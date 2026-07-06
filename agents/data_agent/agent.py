@@ -17,7 +17,8 @@ try:
             server_params=StdioServerParameters(
                 command=sys.executable,
                 args=[STATS19_MCP_PATH]
-            )
+            ),
+            timeout=30.0
         )
     )
     mcp_tools.append(stats19_mcp)
@@ -30,7 +31,8 @@ try:
             server_params=StdioServerParameters(
                 command=sys.executable,
                 args=[MORTH_MCP_PATH]
-            )
+            ),
+            timeout=30.0
         )
     )
     mcp_tools.append(morth_mcp)
