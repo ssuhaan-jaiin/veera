@@ -16,6 +16,7 @@ export default function TopBar({ status }: TopBarProps) {
 
   return (
     <div
+      className="top-bar"
       style={{
         width: '100%',
         height: '60px',
@@ -28,8 +29,9 @@ export default function TopBar({ status }: TopBarProps) {
       }}
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-        <img src="/logo.png" alt="Veera Logo" style={{ height: '32px', objectFit: 'contain' }} />
+        <img src="/logo.png" alt="Veera Logo" className="top-bar-logo" style={{ height: '32px', objectFit: 'contain' }} />
         <span
+          className="top-bar-wordmark"
           style={{
             fontFamily: "'Playfair Display', serif",
             fontSize: '22px',
@@ -42,7 +44,7 @@ export default function TopBar({ status }: TopBarProps) {
       </div>
 
       <div
-        className={pulse ? 'animate-pulse' : undefined}
+        className={`status-pill${pulse ? ' animate-pulse' : ''}`}
         style={{
           background: bg,
           color,

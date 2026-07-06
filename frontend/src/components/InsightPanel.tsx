@@ -38,6 +38,7 @@ function AnimatedLoader() {
 export default function InsightPanel({ response, isLoading }: InsightPanelProps) {
   return (
     <div
+      className="insight-panel"
       style={{
         height: '100%',
         overflowY: 'auto',
@@ -106,31 +107,21 @@ export default function InsightPanel({ response, isLoading }: InsightPanelProps)
             </div>
           )}
 
-          {!response.error && (
-            <>
-              {response.whatHappened && (
-                <InsightCard label="What Happened" content={response.whatHappened} />
-              )}
-              {response.whereItClusters && (
-                <InsightCard label="Where It Clusters" content={response.whereItClusters} />
-              )}
-              {response.whyItLikelyHappened && (
-                <InsightCard label="Why It Happened" content={response.whyItLikelyHappened} />
-              )}
-              {response.whatShouldChange && (
-                <InsightCard label="Recommendations" content={response.whatShouldChange} />
-              )}
-              {response.indiaUkContext && (
-                <InsightCard label="India vs UK" content={response.indiaUkContext} />
-              )}
-              {response.dataSources && (
-                <InsightCard label="Sources" content={response.dataSources} />
-              )}
-              {response.trustNote && (
-                <InsightCard label="Trust & Transparency" content={response.trustNote} variant="trust" />
-              )}
-            </>
-          )}
+          {!response.error && (() => {
+            const cards = [
+              response.whatHappened && { label: 'What Happened', content: response.whatHappened },
+              response.whereItClusters && { label: 'Where It Clusters', content: response.whereItClusters },
+              response.whyItLikelyHappened && { label: 'Why It Happened', content: response.whyItLikelyHappened },
+              response.whatShouldChange && { label: 'Recommendations', content: response.whatShouldChange },
+              response.indiaUkContext && { label: 'India vs UK', content: response.indiaUkContext },
+              response.dataSources && { label: 'Sources', content: response.dataSources },
+              response.trustNote && { label: 'Trust & Transparency', content: response.trustNote, variant: 'trust' as const },
+            ].filter((c): c is { label: string; content: string; variant?: 'trust' } => Boolean(c))
+
+            return cards.map((card, i) => (
+              <InsightCard key={card.label} label={card.label} content={card.content} variant={card.variant} delay={i * 60} />
+            ))
+          })()}
         </>
       )}
     </div>

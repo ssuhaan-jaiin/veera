@@ -25,8 +25,9 @@ export default function App() {
 
   return (
     <div
+      className="app-shell"
       style={{
-        height: '100vh',
+        height: '100dvh',
         display: 'flex',
         flexDirection: 'column',
         background: '#0a1628',
@@ -36,24 +37,18 @@ export default function App() {
       <TopBar status={status} />
       <QueryInput onSubmit={handleQuery} isLoading={isLoading} />
 
-      <div style={{ flex: 1, display: 'flex', overflow: 'hidden' }}>
-        <div
-          style={{
-            width: '62%',
-            height: '100%',
-            borderRight: '1px solid #1e3a52',
-          }}
-        >
+      <div className="main-area">
+        <div className="map-col">
           <MapPanel markers={markers} />
         </div>
 
-        <div style={{ width: '38%', height: '100%', overflow: 'hidden' }}>
+        <div className="insight-col">
           <InsightPanel response={response} isLoading={isLoading} />
         </div>
       </div>
-      
-      <div style={{ padding: '8px', textAlign: 'center', background: '#0a1628', borderTop: '1px solid #1e3a52' }}>
-        <img src="/VEERA.png" alt="Veera Footer Logo" style={{ height: '24px', opacity: 0.7 }} />
+
+      <div className="footer-bar" style={{ padding: '8px', textAlign: 'center', background: '#0a1628', borderTop: '1px solid #1e3a52' }}>
+        <img src="/VEERA.png" alt="Veera Footer Logo" style={{ height: '24px', opacity: 0.7, transition: 'opacity 0.2s ease' }} />
       </div>
     </div>
   )

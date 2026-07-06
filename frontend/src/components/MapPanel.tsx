@@ -80,6 +80,7 @@ export default function MapPanel({ markers }: MapPanelProps) {
       </MapContainer>
 
       <div
+        className="map-legend"
         style={{
           position: 'absolute',
           bottom: '32px',

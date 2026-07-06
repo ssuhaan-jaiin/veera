@@ -24,6 +24,7 @@ export default function QueryInput({ onSubmit, isLoading }: QueryInputProps) {
 
   return (
     <div
+      className="query-bar"
       style={{
         width: '100%',
         height: '72px',
@@ -44,6 +45,7 @@ export default function QueryInput({ onSubmit, isLoading }: QueryInputProps) {
         onBlur={() => setFocused(false)}
         disabled={isLoading}
         placeholder="Ask Veera about road safety in the UK or India..."
+        className="query-input"
         style={{
           flex: 1,
           height: '44px',
@@ -63,6 +65,7 @@ export default function QueryInput({ onSubmit, isLoading }: QueryInputProps) {
       <button
         onClick={submit}
         disabled={!canSubmit}
+        className="query-submit"
         style={{
           height: '44px',
           padding: '0 24px',
@@ -74,7 +77,6 @@ export default function QueryInput({ onSubmit, isLoading }: QueryInputProps) {
           fontWeight: 500,
           color: '#f0f4f8',
           cursor: canSubmit ? 'pointer' : 'not-allowed',
-          transition: 'background 0.15s',
           flexShrink: 0,
         }}
         onMouseEnter={e => {

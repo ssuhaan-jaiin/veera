@@ -4,19 +4,22 @@ interface InsightCardProps {
   label: string
   content: string
   variant?: 'default' | 'trust'
+  delay?: number
 }
 
-export default function InsightCard({ label, content, variant = 'default' }: InsightCardProps) {
+export default function InsightCard({ label, content, variant = 'default', delay = 0 }: InsightCardProps) {
   const isTrust = variant === 'trust'
 
   return (
     <div
+      className="insight-card"
       style={{
         background: isTrust ? '#0d1a2e' : '#0a1628',
         border: `1px solid ${isTrust ? '#16425B' : '#1e3a52'}`,
         borderRadius: '8px',
         padding: '16px',
         marginBottom: '8px',
+        animationDelay: `${delay}ms`,
       }}
     >
       <div
